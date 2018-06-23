@@ -1,4 +1,4 @@
-Welcome to the es-carousel wiki!
+Welcome to the ECMAScript Carousel wiki!
 
 Installing
 ----------
